@@ -1,0 +1,1 @@
+{"author":{"name":"ruiduobao"},"description":"STAC-based Landsat 8/9 Collection 2 Level 2 downloader with cloud cover filtering and visual progress","name":"landsat-download","version":"0.1.2"}
